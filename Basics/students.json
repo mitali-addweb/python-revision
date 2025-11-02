@@ -1,0 +1,7 @@
+{
+  "students": [
+      {"name": "Mitali", "age": 23, "city": "Ahmedabad"},
+      {"name": "Deep", "age": 24, "city": "Mumbai"},
+      {"name": "Aarohi", "age": 22, "city": "Pune"}
+  ]
+}
